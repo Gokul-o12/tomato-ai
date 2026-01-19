@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+python-multipart
+ultralytics
+opencv-python-headless
+pillow
+python-dotenv
+numpy==1.26.4
+psycopg2-binary
+python-jose[cryptography]
+pydantic
+google-cloud-storage
